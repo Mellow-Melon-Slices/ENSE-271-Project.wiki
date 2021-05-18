@@ -28,6 +28,6 @@ Having to use an unfamiliar programming environment.
 Having to use a content management system.
 
 # Project Documents
-[User Story Map](https://landofooo.storiesonboard.com/m/activity-1-story-map)
-[Affinity Diagram](https://landofooo.storiesonboard.com/m/mms-affinity-map)
+[User Story Map](https://landofooo.storiesonboard.com/m/activity-1-story-map)<br>
+[Affinity Diagram](https://landofooo.storiesonboard.com/m/mms-affinity-map)<br>
 [Empathy Map](https://docs.google.com/drawings/d/1QxTct-neyg7on6NOEsXDUtP4JmaQuwZXv6VDqgkBF-g/edit)
